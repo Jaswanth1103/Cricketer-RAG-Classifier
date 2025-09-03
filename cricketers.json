@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Virat Kohli",
+    "description": "Virat Kohli is an Indian cricketer, former captain of India, known for his consistency.",
+    "stats": "Runs: 12000+, Avg: 58.2",
+    "greatest_match": "2016 vs Australia - chase of 330",
+    "achievements": "Multiple ICC awards, Fastest to 8000 ODI runs"
+  },
+  {
+    "name": "MS Dhoni",
+    "description": "MS Dhoni is a former Indian cricket captain and wicketkeeper-batsman.",
+    "stats": "Runs: 10500+, Avg: 50.6, Wickets: 0",
+    "greatest_match": "2011 World Cup Final",
+    "achievements": "Led India to 2007 T20 & 2011 ODI World Cup wins"
+  },
+  {
+    "name": "Sachin Tendulkar",
+    "description": "Sachin Tendulkar is a former Indian cricketer, 'God of Cricket'.",
+    "stats": "Runs: 34000+, Avg: 53.7",
+    "greatest_match": "2003 vs Pakistan - 98 in Asia Cup",
+    "achievements": "Hundreds of batting records, Bharat Ratna"
+  },
+  {
+    "name": "AB de Villiers",
+    "description": "AB de Villiers is a former South African cricketer, known for 360-degree batting.",
+    "stats": "Runs: 9500+, Avg: 53.5",
+    "greatest_match": "2015 World Cup vs West Indies - 162*",
+    "achievements": "ICC Player of the Year 2010, 2014"
+  },
+  {
+    "name": "Yuvraj Singh",
+    "description": "Yuvraj Singh is a former Indian cricketer, aggressive middle-order batsman.",
+    "stats": "Runs: 8700+, Avg: 36.5",
+    "greatest_match": "2007 T20 WC vs Australia - 6 sixes in an over",
+    "achievements": "Player of the Tournament 2011 WC"
+  }
+]
